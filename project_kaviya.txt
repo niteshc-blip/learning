@@ -1,0 +1,106 @@
+Kaviya AI Development
+
+Project: KaviaAI
+Applied UI & Architecture Deletion API changes in qa branch and tested it locally.
+
+Project: Kavia AI
+Updated generic card's UI to include 3 dots menu with a delete option.
+Added generic function to delete cards. Deletion of card will occur based on the props sent by parent.
+Tested the updated UI and container deletion endpoint.
+
+Project: KaviaAI
+Tested SAD & PRD Documents generation on QA server.
+Developed UI of Architecture Requirements deletion Menu and Used Fetch API to call backend API for deletion, in Next.js.
+Persisted the deleted data in UI
+
+Project: Kavia AI
+Tasks completed by me and Jeffrey Joseph
+Developed 4 APIs for several component(containers, requirements,etc)  deletions
+Tested the APIs on new and existing projects.
+
+Project: KaviaAI
+Worked on SAD/PRD documentation generation restrictions. Made sure it must not get generated before certain required discussions are completed.
+Developed an API with Cypher query to delete one Architectural Requirement at a time, along with the related data.
+Tested a potential bug occurring after uploading a YAML file in architectural discussion and confirmed it is not occurring in QA server. 
+
+Project: KaviaAI
+Tasks completed by Me and Jeffrey Joseph
+Tested and debugged new 'guided discussion' feature
+Found the root cause of a major issue ( failure of SAD/PRD documentation generation) and reported the bugs present in it.
+The Training Sheet assigned is also being completed according to the timeline given.
+
+Project:: KaviaAI
+Identified the file-naming issue and updated documentation_configuration.prompt for proper SAD & PRD documents name generation.
+Solved minor bugs found in LLM response, solved them and tested to check if the generated information persists in different project's documents generation.
+
+Project Kavia AI
+- Identified the library to convert svg to png
+- Verified a dev server after the prompt push. 
+- Working on an instance where the system context does not generate a diagram.
+
+Project: KaviaAI
+Created to function to convert D2 diagram syntax to SVG format and then further convert it to PNG, and add it in the DOCX file.
+Updated and optimized Cloud Infrastructure Diagram generation prompt to get a more structured response from OpenAI.
+Tested locally to check if bugs still persist.
+
+Project KaviaAI 
+ - Created and updated a new prompt for the High-Level Design (HLD) diagram.
+ - Validated the proper functioning of the SAD and PRD in the QA environment.
+ - Resolved issues by modifying the User Interface Metadata API.
+
+Project: KaviaAI
+Further modified prompt which generated Cloud infrastructure and Integration diagrams
+Modified API response, to provide diagram type (mermaid or d2)
+Added logic to include newly added diagrams in DOCX file Generation API. 
+
+Project : Kavia AI
+Tasks completed by Me and Hiren Metaliya
+ -  Debugged the existing prompt to generating a better diagram and LLM responses.
+ -  Developed a new prompt specifically for generating integration architecture diagrams.
+ - Updated data models to deliver structured responses to the front end.
+ - Optimized the code responsible for generating diagrams.                
+
+
+Project : Kavia AI
+ - Added new sections in the System Architecture Document (SAD): Deployment and Infrastructure, Non-Functional Requirements, Assumptions and Constraints, and three additional sub-sections.
+ - Tested and validated the final SAD file generation, ensuring alignment with the High-Level Design Documentation.
+
+Project : Kavia AI
+Tasks completed by Me and Jeffrey Joseph
+Tested on local & dev server and confirmed that no duplication of any container/s occur. The updated prompts work totally fine.
+Updated a prompt that was one of the potential reasons that caused failure of PRD & SAD documents generation. Tried testing it on local server but faced a few issues. Will try to test it again tomorrow.
+
+Project : Kavia AI
+Task Completed by Me and Hiren Metaliya
+ - Replaced the existing Mermaid code API implementation with the Mermaid CLI approach to improve performance, and local rendering capabilities.
+ - Performed local testing and verification to ensure correct diagram generation.
+ - Tried to Debug the Dev Server issue. 
+
+
+Project: Kavia AI 
+Updated the potential reasons within the SAD/PRD documentation generated.
+Encountered a bug where one diagram/figure was not generated in the SAD documentation.
+Identified the root cause of the above issue that led to the failure.
+
+
+Project : Kavia AI
+ 
+- Duplicate Container Generation  Fix
+ Fixed a rare issue causing duplicate containers with almost same content, specially the frontend ones (e.g., Calory App    Frontend vs calory_app_frontend) due to some inconsistency in naming rules in base_discussion.prompt and base_configuration.prompt  files. Added clear Display Name/Repository Name standards, enforced case-insensitive matching, and ensured update flows don’t  trigger duplicate creation.
+ 
+- Identified Potential reasons that causes failure of PRD or SAD documents generation.
+ 
+
+Project : dod-pyscrape-api
+Used two Pre-Trained models:
+For Reviews Contradiction Classification
+For Reviews Summarization
+Integrated PostgreSQL database for testing purposes.
+Created four APIs:
+Add a new tour place with its Do’s and Don’ts to the database.
+Add Do’s and Don’ts to an existing place in the database.
+Check for contradictions among the Do’s and Don’ts.
+Summarize reviews, tips, and Do’s/Don’ts of a place into a concise paragraph.
+
+
+

@@ -1,0 +1,57 @@
+Since you are Python AI/ML dev:
+
+1. LLM orchestration patterns (Python)
+
+Prompt templates
+
+Multi-step prompting
+
+Retry + validation loops
+
+Structured outputs (Pydantic models)
+
+2. DOCX generation in Python
+
+Learn:
+
+python-docx
+
+How to insert images
+
+Sectioned documents
+
+Styles & headings
+
+3. Diagram pipelines
+
+Understand:
+
+Mermaid syntax
+
+D2 diagram language
+
+SVG → PNG conversion
+
+CLI invocation from Python (subprocess)
+
+4. Neo4j + Cypher (Python side)
+
+neo4j Python driver
+
+Transaction management
+
+Safe delete patterns
+
+Graph traversal
+
+5. LLM failure debugging
+
+Partial outputs
+
+Missing sections
+
+Inconsistent naming
+
+Token limits
+
+Prompt drift

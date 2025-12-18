@@ -1,0 +1,22 @@
+Learning : OpenAI Library
+
+
+Prompt Engineering 
+- Few Shot Learning
+- Multi-step Prompting
+
+Structured Output 
+- Creating a structured output with Pydantic 
+
+Function Calling and tool calling in OpenAI
+
+
+Today:
+- Learned about how to create a structured output with pydantic and using raw Json.
+- Learned about the chatcompletion API of OpenAI
+- Learned the response API vs chat completions api 
+- Explored the native tools present in the OpenAI
+- Learned about the conversation state to keep track of the history of the messages
+- Learned about the Background Mode to handle tasks which takes longer duration to complete.
+
+- Starting to learn about gemini API 
